@@ -1,0 +1,156 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: rgb(49, 202, 244);
+}
+
+.container {
+    font-size: 16px;
+    background-color: rgb(255, 255, 255);
+    width: 90vw;
+    max-width: 34em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    padding: 3em;
+    border-radius: 0.6em;
+    box-shadow: 0 1.2em 2.4em rgba(111, 85, 0, 0.25);
+}
+
+#lang-select {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    margin-bottom: 1em;
+}
+
+#lang-select button {
+    padding: 0.5em 1em;
+    border-radius: 0.3em;
+    border: 2px solid rgb(0, 0, 0);
+    background: rgb(244, 197, 49);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1em;
+    font-size: 1.1em;
+}
+
+#options-container {
+    text-align: center;
+}
+
+#options-container div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 1.2em 0 2.4em 0;
+}
+
+#options-container button {
+    padding: 0.6em 1.2em;
+    border: 3px solid rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 0.3em;
+    text-transform: capitalize;
+}
+
+#options-container button:disabled {
+    border: 3px solid rgb(128, 128, 128);
+    color: rgb(128, 128, 128);
+    background-color: rgb(239, 239, 239);
+}
+
+#options-container button.active {
+    background-color: rgb(244, 197, 49);
+    border: 3px solid rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+}
+
+.constter-container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6em;
+}
+
+#constter-container button {
+    height: 2.4em;
+    width: 2.4em;
+    border-radius: 0.3em;
+    background-color: rgb(255, 255, 255);
+}
+
+#user-input-section {
+    display: flex;
+    justify-content: center;
+    font-size: 1.8em;
+    margin: 0.6em 0 1.2em 0;
+}
+
+.new-game-popup {
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 0.6em;
+}
+
+.hide {
+    display: none;
+}
+
+#result-text h2 {
+    font-size: 1.8em;
+    text-align: center;
+}
+
+#result-text p {
+    font-size: 1.25em;
+    margin: 1em 0 2em 0;
+}
+
+#result-text span {
+    font-weight: 600;
+}
+
+#new-game-button {
+    font-size: 1.25em;
+    padding: 0.5em 1em;
+    background-color: rgb(244, 197, 49);
+    border: 3px solid rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    border-radius: 0.2em;
+}
+
+.win-msg {
+    color: rgb(57, 215, 141);
+}
+
+.lose-msg {
+    color: rgb(254, 81, 82);
+}
+
+canvas {
+    display: block;
+    margin: auto;
+    border: 1px solid rgb(0, 0, 0);
+}

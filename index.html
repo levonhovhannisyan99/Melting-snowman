@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Permissions-Policy" content="interest-cohort=()">
+    <title>Snowman</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap&" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <audio id="win_sound" src="./untitled folder/uvin.mp3" autoplay="auto"></audio>
+    <audio id="lo_sound" src="./untitled folder/luz.mp3" autoplay="auto"></audio>
+    <div class="container">
+        <div id="lang-select">
+            <button id="hy-btn">Հայերեն</button>
+            <button id="en-btn">English</button>
+        </div>
+        <div id="stats">
+            <span id="lives"></span>
+            <span id="wins"></span>
+            <span id="losses"></span>
+        </div>
+        <div id="options-container"></div>
+        <div id="constter-container" class="constter-container hide"></div>
+        <div id="user-input-section"></div>
+        <canvas id="canvas" width="150" height="150"></canvas>
+        <div id="new-game-container" class="new-game-popup hide">
+            <div id="result-text"></div>
+            <button id="new-game-button">Նոր խաղ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
